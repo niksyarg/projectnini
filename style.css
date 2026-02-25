@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e0e5e9; /* Светло-серый фон как на фото */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    width: 90%;
+    max-width: 1000px;
+}
+
+/* Стили заголовка Todo */
+.logo-section h1 {
+    font-size: 80px;
+    color: #0084c2;
+    font-weight: 800;
+}
+
+/* Основной виджет */
+.todo-widget {
+    background: white;
+    width: 380px;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* Шапка с картинкой */
+.widget-header {
+    height: 150px;
+    background: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&q=80&w=500') center/cover;
+    position: relative;
+    padding: 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.time-overlay {
+    color: white;
+    text-align: right;
+}
+
+.date {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.time {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Поле ввода */
+.input-area {
+    display: flex;
+    padding: 15px 20px;
+    gap: 10px;
+    align-items: center;
+}
+
+.input-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background: #f0f2f5;
+    padding: 8px 12px;
+    border-radius: 8px;
+    color: #8da1b5;
+}
+
+.input-wrapper input {
+    border: none;
+    background: transparent;
+    margin-left: 10px;
+    outline: none;
+    width: 100%;
+}
+
+.add-btn {
+    background-color: #4ed3ad;
+    color: white;
+    border: none;
+    width: 60px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #3eb896;
+}
+
+/* Список дел */
+.todo-list {
+    list-style: none;
+    padding: 0 20px 20px 20px;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.todo-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.task-time {
+    font-size: 11px;
+    color: #999;
+}
+
+/* Иконки действий */
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.actions .fa-check-circle {
+    color: #ccc;
+    font-size: 18px;
+}
+
+.actions .fa-check-circle.completed {
+    color: #4ed3ad;
+}
+
+.actions .fa-circle {
+    color: #4ed3ad;
+    font-size: 18px;
+}
+
+.actions .delete {
+    color: #ff8a8a;
+    font-size: 16px;
+    cursor: pointer;
+}
